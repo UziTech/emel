@@ -55,7 +55,7 @@
     "cross-env": "^10.1.0",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.1.0",
     "rollup": "^4.70.2",
     "semantic-release": "^26.0.2",
     "tsd": "^0.33.0"
