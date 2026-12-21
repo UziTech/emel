@@ -54,7 +54,7 @@
     "@semantic-release/release-notes-generator": "^15.0.1",
     "cross-env": "^10.1.0",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "rollup": "^5.1.0",
     "semantic-release": "^26.0.3",
